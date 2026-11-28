@@ -11,4 +11,4 @@ test:
 	uv run pytest
 
 test-coverage:
-	uv run pytest --cov --cov-report=term-missing
+	uv run pytest --cov --cov-report=term-missing --cov-report=xml:coverage.xml
